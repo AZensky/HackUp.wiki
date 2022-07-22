@@ -17,14 +17,6 @@ store = {
             }
         optionalOrderedList: []
         },
-    rsvps: {
-        rsvpId: {
-            rsvpData,
-            user: {userData},
-            event: {eventData}
-        },
-        optionalOrderedList: []
-        },
     groups: {
         normalizedGroupData,
         users: {normalizedUserData},
