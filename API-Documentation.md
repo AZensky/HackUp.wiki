@@ -17,7 +17,7 @@ Personal Notes
 
 - I would like to improve the efficiency of some of my queries. I lazy loaded some of my aggregate queries, and I believe I could improve the efficiency by eager loading the data.
 
-### All endpoints that require authentication
+**All endpoints that require authentication**
 
 All endpoints that require a current user to be logged in.
 
