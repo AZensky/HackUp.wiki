@@ -1,9 +1,9 @@
 
-# Meetup Clone
+# API-Routes
 
-## Deployed Project: https://api-meetup-clone.herokuapp.com/
+Deployed Project: https://api-meetup-clone.herokuapp.com/
 
-## Personal Notes
+Personal Notes
 
 1. What was the most challenging part of this project for you?
 
@@ -17,13 +17,7 @@
 
 - I would like to improve the efficiency of some of my queries. I lazy loaded some of my aggregate queries, and I believe I could improve the efficiency by eager loading the data.
 
-## Database Schema Design:
-
-![meetup_diagram](https://user-images.githubusercontent.com/95510710/177867178-ed3c0bc8-959e-4f66-a82e-ce91e5eef7c0.png)
-
-## API Documentation
-
-## All endpoints that require authentication
+### All endpoints that require authentication
 
 All endpoints that require a current user to be logged in.
 
