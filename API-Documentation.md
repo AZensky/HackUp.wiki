@@ -1,8 +1,6 @@
 
 # API-Routes
 
-Deployed Project: https://api-meetup-clone.herokuapp.com/
-
 Personal Notes
 
 1. What was the most challenging part of this project for you?
