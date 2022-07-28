@@ -1,4 +1,4 @@
-### Meetup Store Shape:
+### Meetup Redux State Shape:
 ```js
 store = {
     session: {
