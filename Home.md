@@ -1,16 +1,16 @@
-## HackUp
+# HackUp
 
 HackUp is a website clone, inspired by Meetup. HackUp can be used to find groups and individuals interested in programming and technology. HackUp users can also find events, such as hackathons and webinars, where they can test their skills or learn more technologies. It is ideal for all members of the tech industry, from beginner programmers to experienced developers.
 
 Live Site: [HackUp](https://api-meetup-clone.herokuapp.com/)
 
-### Wiki Links
+## Wiki Links
 - [API Documentation](https://github.com/AZensky/meetup-clone/wiki/API-Documentation)
 - [Database Schema](https://github.com/AZensky/meetup-clone/wiki/Database-Schema)
 - [Feature List](https://github.com/AZensky/meetup-clone/wiki/Feature-List)
 - [Redux State Shape](https://github.com/AZensky/meetup-clone/wiki/Redux-State-Shape)
 
-### Tech Stack
+## Tech Stack
 
 Frameworks, Platforms, and Libraries:
 
@@ -24,11 +24,11 @@ Hosting:
 
 ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white)
 
-### Landing Page
+## Landing Page
 
 ![image](https://user-images.githubusercontent.com/95510710/181406991-7a1af07d-2631-4f29-9faa-a0d6682aac6b.png)
 
-### Getting Started
+## Getting Started
 
 - Clone the repo
 - Open up two terminals, one for the backend, and one for the frontend
