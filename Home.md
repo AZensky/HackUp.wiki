@@ -28,9 +28,41 @@ Hosting:
 
 ![image](https://user-images.githubusercontent.com/95510710/181406991-7a1af07d-2631-4f29-9faa-a0d6682aac6b.png)
 
-## Getting Started
+## Events Page
+
+![image](https://user-images.githubusercontent.com/95510710/181407609-ff84eccb-3023-415f-be36-b1e058dc8150.png)
+
+## Groups Page
+
+![image](https://user-images.githubusercontent.com/95510710/181407667-98a9bc50-5631-49f3-a7d1-cf198d7881ed.png)
+
+## Event Details Page
+
+![image](https://user-images.githubusercontent.com/95510710/181407786-a514f6ab-8109-4e0b-ada5-c525e4600d3e.png)
+
+## Group Details Page
+
+![image](https://user-images.githubusercontent.com/95510710/181407890-afc09d79-46f4-480c-be8c-6671b76ee827.png)
+
+## User Profile Page
+
+![image](https://user-images.githubusercontent.com/95510710/181407984-5537f7a8-180b-4c35-bf64-12887ba3f6be.png)
+
+
+
+## Run Locally
 
 - Clone the repo
 - Open up two terminals, one for the backend, and one for the frontend
-- cd into backend, run npm install, and then npm start
-- cd into frontend, run npm install, and then npm start
+- In the first terminal, cd into the backend folder, run npm install to install the necessary dependencies, and then run npm start
+- In the second terminal, cd into the frontend folder, run npm install to install the necessary dependencies, and then run npm start
+
+## To-do-list
+
+- Images feature
+- Event Attendees feature
+- Group Members feature
+- Venues feature
+
+All to-do features have fully functional and implemented database tables and API routes. Only the UI is left to implement.
+
