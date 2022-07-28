@@ -23,4 +23,4 @@
 ## Search Filter
 
 - Implemented a search filter on the home page and the navigation bar outside of the home page. 
-- The search filter finds all events that contain the word inputted into the search bar and displays them on the events page.
+- The search filter finds all events that contain the word inputted into the search bar (case-sensitive) and displays them on the events page.
