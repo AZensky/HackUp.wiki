@@ -48,7 +48,9 @@ Hosting:
 
 ![image](https://user-images.githubusercontent.com/95510710/181407984-5537f7a8-180b-4c35-bf64-12887ba3f6be.png)
 
+## Responsive Design
 
+![image](https://user-images.githubusercontent.com/95510710/181408623-8045bba2-760f-4784-95c1-97b2917d564b.png)
 
 ## Run Locally
 
